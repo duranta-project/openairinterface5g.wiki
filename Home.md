@@ -1,1 +1,1 @@
-Welcome to the Duranta RAN -- openairinterface5g wiki!
+Welcome to the Duranta -- openairinterface5g wiki!
