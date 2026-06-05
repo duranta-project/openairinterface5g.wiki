@@ -1,6 +1,6 @@
 We are holding weekly Duranta OAI Developer Calls open to all community members.
 
-Note that we plan to update these calls to LFN zoom-based calls soon.
+Note that we will change these calls to LFN Zoom-based calls starting on 18 June, 2026.
 
 ## General developer calls
 
