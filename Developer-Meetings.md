@@ -1,9 +1,9 @@
 We are holding weekly Duranta OAI Developer Calls open to all community members.
 
-Note that we will change these calls to LFN Zoom-based calls starting on 18 June, 2026.
+Note that we change these calls to LFX Meetings (Zoom-based calls) starting on 18 June, 2026. You can find the links in the [LFX Meetings calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/duranta?view=week).
 
 ## General developer calls
 
-**Odd weeks:** [Thursday 11:00 CET (for Asia)](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MjM4NDIyMWMtOGJhNS00OWM2LWE1YTEtMWJkOWQ3MDNlM2U4%40thread.v2/0?context=%7b%22Tid%22%3a%22385df7a5-d39f-465f-b89c-0d74287c0231%22%2c%22Oid%22%3a%221b245629-67a8-4991-8bf7-9971f40cdb5c%22%7d)
+**Odd weeks:** [Thursday 11:00 CET (for Asia)](https://zoom-lfx.platform.linuxfoundation.org/meeting/91772358401?password=7d396646-41f7-4723-a52a-4e2b9d75ab6c)
 
-**Even weeks:** [Thursday 16:00 CET (for Americas)](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MjViZTkxZDEtNmI5NC00OTlhLWEwZTgtMDYzZTYwNjZiNjNl%40thread.v2/0?context=%7b%22Tid%22%3a%22385df7a5-d39f-465f-b89c-0d74287c0231%22%2c%22Oid%22%3a%221b245629-67a8-4991-8bf7-9971f40cdb5c%22%7d)
+**Even weeks:** [Thursday 16:00 CET (for Americas)](https://zoom-lfx.platform.linuxfoundation.org/meeting/91482439703?password=6f4d53e7-fcd5-45e0-98de-1637860c032e)
