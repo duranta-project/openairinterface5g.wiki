@@ -1,6 +1,6 @@
 We are holding weekly Duranta OAI Developer Calls open to all community members.
 
-Note that we change these calls to LFX Meetings (Zoom-based calls) starting on 18 June, 2026. You can find the links in the [LFX Meetings calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/duranta?view=week).
+Note that we change these calls to LFX Meetings (Zoom-based calls) starting on 18 June, 2026. You can find the links in the [LFX Meetings calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/duranta?view=week). You can also generate invites in the calendar (by "Registering").
 
 ## General developer calls
 
