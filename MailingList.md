@@ -27,7 +27,7 @@ At the very minimum, your e-mail should contain the following information:
 - OAI gNB/DU/CU/CU-CP/CU-UP configuration file in `.conf` (text) format only. No (Libre/Microsoft) Office files.
 - Logs of OAI gNB/DU/CU/CU-CP/CU-UP in `.log` or `.txt` (text) format only. No (Libre/Microsoft) Office files. No screenshots of logs!
 - In case your question is related to performance, include a small description of the machine (Operating System, Kernel version, CPU, RAM, and networking card) and a diagram of your testing environment.
-- Known/open issues are present on [GitLab](https://gitlab.eurecom.fr/oai/openairinterface5g/-/issues), so keep checking.
+- Known/open issues are present on [GitLab](https://github.com/duranta-project/openairinterface5g/issues), so keep checking.
 
 Always remember: a structured email will help us and the community understand your issues quickly, making it more likely to receive attention. Please do not send the same email to multiple mailing lists; it won't help your email get more attention. Instead, target the pertaining mailing list (CN or RAN, user or developer).
 
